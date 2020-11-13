@@ -13,4 +13,74 @@
 * function drawText This draws the text for lives and score on the screen.
 
 # Variables
-var difficulty = ''; var maxSpeed = 0; var minSpeed = 0; var imgAssets; var playerXpos = 0; var playerYpos = 0; var playerXspeed = 5; var playerYspeed = 5; const PLAYER_SIZE = 40; const PLAYER_WIDTH = 37; const PLAYER_HEIGHT = 49; var playerSpriteImgNum = 0; var playerSprites = []; var playertotal = 16; var playerRowCount = 0; var carXpos = 0; var carYpos = 0; var carXspeed = 5; var carYspeed = 5; const CAR_SIZE = 60; var carStart = true; var lives = 5; var level = 1; const UP_ARROW_KEY = 38; const DOWN_ARROW_KEY = 40; const LEFT_ARROW_KEY = 37; const RIGHT_ARROW_KEY = 39; var upArrowKeyPressed = false; var downArrowKeyPressed = false; var rightArrowKeyPressed = false; var leftArrowKeyPressed = false; var starting = true; var gameRun = true; var cars = []; var carTotal = 8; var img = new Image(); var singleLoadImg = true;* 
+* drawText vars
+        var username 
+        var userNamePass
+        var difficulty
+        var pass 
+        var score
+        var lives 
+
+* speed for cars (loop)
+        var maxSpeed 
+        var minSpeed 
+
+* Player Variables
+        var playerXpos
+        var playerYpos
+        var playerXspeed 
+        var playerYspeed
+ 
+* player movement variables
+        var leftKeyPressed 
+        var rightKeyPressed 
+        var upKeyPressed 
+        var downKeyPressed 
+
+*  player spriteSheet variables
+        var playerSrcX 
+        var playerSrcY
+        var playerSpriteImgNum
+        var playerSprites 
+        var playertotal 
+        var playerRowCount
+        var antiFrameRate
+
+* Cars Variables
+        var cars
+        var totalCars
+        var carLane
+
+* Game starting variables      
+        var startingPos
+        var gameRun
+
+* car variables
+            var carXpos
+            var carYpos
+            var carDwidth
+            var carDheight
+            var carDxpos
+            var carDypos
+            var carXspeed
+
+* Image Variables
+            var player 
+            var carImg 
+            var bgImage 
+
+# Constants
+* Player Constants
+        const PLAYER_SIZE
+        const PLAYER_WIDTH 
+        const PLAYER_HEIGHT
+
+* Player Movement Constants
+        const LEFT_KEY
+        const RIGHT_KEY
+        const UP_KEY 
+        const DOWN_KEY
+
+* Car Constants
+        const CAR_WIDTH
+        const CAR_HEIGHT
