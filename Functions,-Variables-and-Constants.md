@@ -14,73 +14,73 @@
 
 # Variables
 * drawText vars
-        var username 
-        var userNamePass
-        var difficulty
-        var pass 
-        var score
-        var lives 
+        var username, 
+        var userNamePass,
+        var difficulty,
+        var pass,
+        var score,
+        var lives, 
 
 * speed for cars (loop)
-        var maxSpeed 
-        var minSpeed 
+        var maxSpeed, 
+        var minSpeed, 
 
 * Player Variables
-        var playerXpos
-        var playerYpos
-        var playerXspeed 
-        var playerYspeed
+        var playerXpos,
+        var playerYpos,
+        var playerXspeed, 
+        var playerYspeed,
  
 * player movement variables
-        var leftKeyPressed 
-        var rightKeyPressed 
-        var upKeyPressed 
-        var downKeyPressed 
+        var leftKeyPressed, 
+        var rightKeyPressed, 
+        var upKeyPressed,
+        var downKeyPressed, 
 
 *  player spriteSheet variables
-        var playerSrcX 
-        var playerSrcY
-        var playerSpriteImgNum
-        var playerSprites 
-        var playertotal 
-        var playerRowCount
-        var antiFrameRate
+        var playerSrcX, 
+        var playerSrcY,
+        var playerSpriteImgNum,
+        var playerSprites, 
+        var playertotal, 
+        var playerRowCount,
+        var antiFrameRate,
 
 * Cars Variables
-        var cars
-        var totalCars
-        var carLane
+        var cars,
+        var totalCars,
+        var carLane,
 
 * Game starting variables      
-        var startingPos
-        var gameRun
+        var startingPos,
+        var gameRun,
 
 * car variables
-            var carXpos
-            var carYpos
-            var carDwidth
-            var carDheight
-            var carDxpos
-            var carDypos
-            var carXspeed
+            var carXpos,
+            var carYpos,
+            var carDwidth,
+            var carDheight,
+            var carDxpos,
+            var carDypos,
+            var carXspeed,
 
 * Image Variables
-            var player 
-            var carImg 
-            var bgImage 
+            var player, 
+            var carImg, 
+            var bgImage, 
 
 # Constants
 * Player Constants
-        const PLAYER_SIZE
-        const PLAYER_WIDTH 
-        const PLAYER_HEIGHT
+        const PLAYER_SIZE,
+        const PLAYER_WIDTH, 
+        const PLAYER_HEIGHT,
 
 * Player Movement Constants
-        const LEFT_KEY
-        const RIGHT_KEY
-        const UP_KEY 
-        const DOWN_KEY
+        const LEFT_KEY,
+        const RIGHT_KEY,
+        const UP_KEY, 
+        const DOWN_KEY,
 
 * Car Constants
-        const CAR_WIDTH
+        const CAR_WIDTH,
         const CAR_HEIGHT
