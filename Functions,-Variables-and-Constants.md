@@ -13,7 +13,7 @@
 * function drawText This draws the text for lives and score on the screen.
 
 # Variables
-* drawText vars
+*** drawText vars**
         var username, 
         var userNamePass,
         var difficulty,
@@ -21,23 +21,23 @@
         var score,
         var lives, 
 
-* speed for cars (loop)
+*** speed for cars (loop)**
         var maxSpeed, 
         var minSpeed, 
 
-* Player Variables
+*** Player Variables**
         var playerXpos,
         var playerYpos,
         var playerXspeed, 
         var playerYspeed,
  
-* player movement variables
+*** player movement variables**
         var leftKeyPressed, 
         var rightKeyPressed, 
         var upKeyPressed,
         var downKeyPressed, 
 
-*  player spriteSheet variables
+***  player spriteSheet variables**
         var playerSrcX, 
         var playerSrcY,
         var playerSpriteImgNum,
@@ -46,16 +46,16 @@
         var playerRowCount,
         var antiFrameRate,
 
-* Cars Variables
+*** Cars Variables**
         var cars,
         var totalCars,
         var carLane,
 
-* Game starting variables      
+*** Game starting variables **     
         var startingPos,
         var gameRun,
 
-* car variables
+*** car variables**
             var carXpos,
             var carYpos,
             var carDwidth,
@@ -64,23 +64,23 @@
             var carDypos,
             var carXspeed,
 
-* Image Variables
+*** Image Variables**
             var player, 
             var carImg, 
             var bgImage, 
 
 # Constants
-* Player Constants
+*** Player Constants**
         const PLAYER_SIZE,
         const PLAYER_WIDTH, 
         const PLAYER_HEIGHT,
 
-* Player Movement Constants
+*** Player Movement Constants**
         const LEFT_KEY,
         const RIGHT_KEY,
         const UP_KEY, 
         const DOWN_KEY,
 
-* Car Constants
+*** Car Constants**
         const CAR_WIDTH,
         const CAR_HEIGHT
