@@ -1,0 +1,1 @@
+The reason I've chosen the master branch's is because the speed for the cars are more achievable for new players to pass some levels and get better for players
