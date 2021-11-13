@@ -12,4 +12,4 @@
 
 **Functionality** = I provided and written instructions alongside the gameCanvas so users know the keys and the goal of the game. I also testing every stage of the game to ensure all bugs were fixed by the time the game was completed. 
 
-**Aesthetics** = I provided the game with a nice background colour of grey to blend in with the sidewalk. The canvas is a nice simple road pattern to compliment the background. The game is in the centre to make it easy for the player to play the game while looking better.
+**Aesthetics** = I provided the game with a nice background colour of light blue to blend in with the sky in the game. The canvas is the original games background. The game is in the centre to make it easy for the player to play the game while looking better.
